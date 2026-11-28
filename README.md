@@ -1,11 +1,8 @@
 # 🛡️ Fraud Detection Using Machine Learning — Complete Beginner's Guide
 
-A complete, beginner-friendly guide to building and deploying an end-to-end **Machine Learning Fraud Detection Web App** in Python, based on the YouTube tutorial:
-**[Fraud Detection Using Machine Learning – Full Python Data Science Project (94% Accuracy)](https://www.youtube.com/watch?v=4Od5_z28iIE)**.
-
-Whether you are completely new to Python, Machine Learning, or deploying web apps, this README explains **every file, every line of code, every ML concept, and every click needed to put your app live on the web**.
-
 ---
+
+Working demo: https://fraud-detection-lavzhc6qyjiwhapprf3qu8i.streamlit.app/
 
 ## Table of Contents
 1. [What Does This Project Do?](#1-what-does-this-project-do)
@@ -395,11 +392,3 @@ If you started with the included demo `fraud_detection_pipeline.pkl` (trained on
 - **Streamlit**: A Python framework that turns Python scripts into interactive web apps without writing HTML/CSS/JavaScript.
 
 ---
-
-## 11. Next Steps to Improve the Model
-
-Once your app is live, try these upgrades to level up your portfolio project:
-1. **Swap in a tree-based model** (`RandomForestClassifier`, `XGBoost`, or `LightGBM`) — these handle non-linear fraud patterns much better and drastically reduce false alarms (higher Precision).
-2. **Use the engineered features** (`balanceDiffOrig` and `balanceDiffDest`) — in the video they were created during EDA but dropped by `ColumnTransformer(..., remainder="drop")`. Adding them to `numeric` usually boosts performance!
-3. **Show fraud probability (`predict_proba`)** in Streamlit (e.g., *"87% chance of fraud"*) instead of only a hard `0`/`1`.
-4. **Track PR-AUC (Precision-Recall AUC)** in addition to Accuracy, as PR-AUC is the industry standard for imbalanced fraud detection.
